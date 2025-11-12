@@ -1,0 +1,5 @@
+C:\Users\user\Desktop\ADSO\TRABAJOS CODIGOS\CORREDOR\POO\Trabajo_2\C#\CsharpProjects\TestProject\obj\Debug\net9.0\TestProject.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Desktop\ADSO\TRABAJOS CODIGOS\CORREDOR\POO\Trabajo_2\C#\CsharpProjects\TestProject\obj\Debug\net9.0\TestProject.AssemblyInfoInputs.cache
+C:\Users\user\Desktop\ADSO\TRABAJOS CODIGOS\CORREDOR\POO\Trabajo_2\C#\CsharpProjects\TestProject\obj\Debug\net9.0\TestProject.AssemblyInfo.cs
+C:\Users\user\Desktop\ADSO\TRABAJOS CODIGOS\CORREDOR\POO\Trabajo_2\C#\CsharpProjects\TestProject\obj\Debug\net9.0\TestProject.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\ADSO\TRABAJOS CODIGOS\CORREDOR\POO\Trabajo_2\C#\CsharpProjects\TestProject\obj\Debug\net9.0\TestProject.sourcelink.json
